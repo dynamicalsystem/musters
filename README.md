@@ -6,7 +6,10 @@ Migrated from [gazette](https://github.com/DynamicalSystem/gazette) loop 08 (mus
 
 ## OODA
 
-- [`ooda/01-music-graph/`](ooda/01-music-graph/) -- the observe-orient-act loop that spawned this repo
+Loops live on the [`ooda`](https://github.com/dynamicalsystem/musters/tree/ooda) orphan branch.
+
+- `01-music-graph` -- the observe-orient-act loop that spawned this repo ([README](https://github.com/dynamicalsystem/musters/blob/ooda/01-music-graph/README.md))
+- `ooda-warehouse-migration` -- housekeeping loop for the fallback -> warehouse migration ([README](https://github.com/dynamicalsystem/musters/blob/ooda/ooda-warehouse-migration/README.md))
 
 ## Spikes
 
@@ -14,4 +17,4 @@ Migrated from [gazette](https://github.com/DynamicalSystem/gazette) loop 08 (mus
 
 ## Status
 
-[~] Orient -> Act. See `ooda/01-music-graph/README.md` for the full arc.
+[~] `01-music-graph` is parked on the `ooda` branch while the control plane migrates from in-tree fallback to the `ooda` orphan branch.
