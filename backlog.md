@@ -9,6 +9,8 @@ outlive the loop that raised them.
   then: "spin up glucose-transporter spike: mutual opt-in match between a private facet and a public interest, trusted-server first"
 - when: 01-music-graph identity substrate reaches Decide
   then: "open festers refactor loop: wind per-festival HMAC pseudonyms back to a single user-level root with derived caps"
+- when: ooda-warehouse-migration reaches Closed
+  then: "set up warehouse worktrees for musters"
 
 ## Observations
 
