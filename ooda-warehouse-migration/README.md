@@ -12,7 +12,7 @@ triggers:
     then: "set up warehouse worktrees for musters"
 ---
 
-# OODA warehouse migration
+# [ARCHIVED] OODA warehouse migration
 
 ## Status
 
