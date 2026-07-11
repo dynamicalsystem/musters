@@ -1,6 +1,20 @@
-# Loop 01: music graph (a semi-permeable, PII-free social graph)
+---
+loop: 01-music-graph
+product: musters
+owner: dynamicalsystem
+status: Orient
+parent: null
+blocked-by: []
+worktrees: []
+prs: []
+triggers: []
+---
 
-## Status: [~] observe
+# music graph (a semi-permeable, PII-free social graph)
+
+## Status
+
+Orient
 
 A new arc, distinct from the (now complete) gazette cloud refactor. The front door
 is `gazette.dynamicalsystem.com` and the home is gazette's loop-06 serve skeleton,
